@@ -157,7 +157,7 @@ Uclassify API result shows the book is good based on the description
 
 ## Conclusion: 
 
-Developed a MEAN stack application called ‘Book Order System’ by using google books API. This application provides basic details about books with different categories and also users can purchase books from the most trusted sites. Here we have implemented our knowledge in using Mongo DB as a backend for user login/register authentication, API calls, designing UI. This application is user friendly.
+Developed a MEAN stack application called ‘Book Order System’ by using google books API. This application provides basic details about books with different categories and also users can purchase books from the most trusted sites. Here we have implemented our knowledge in designing UI, using Mongo DB as a backend for user login/register authentication and API calls. This application is user friendly.
 
 ## References:
 
