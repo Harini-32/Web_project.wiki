@@ -1,7 +1,7 @@
 # Web and Mobile Programming
 # Project-based Exam-1
 
-## TEAM Details
+## Team Details
 
 ### Team - 01
 ### 1. Harini Reddy Anumandla - 02
@@ -9,13 +9,14 @@
 ### 3. Sai Chand Patchala - 27
 ### 4. Pardha Saradhi Ramineni - 32
 
-## ## CONTENTS
+## CONTENTS
 
 ### 1.	Introduction
 ### 2.	Objective
 ### 3.	Implementation
 ### 4.	Screenshots
 ### 5.	Conclusion
+### 6. References
 
 ## Introduction:
 
@@ -146,7 +147,21 @@ Here User can buy the book from amazon
 
 The below page is the google book reviews page.
 
+![image](https://user-images.githubusercontent.com/60243183/86493824-00abbb80-bd41-11ea-8374-5808b09a458b.png)
 
+Uclassify API result shows the book is good based on the description 
+
+![image](https://user-images.githubusercontent.com/60243183/86493849-1c16c680-bd41-11ea-8a9c-520e2454cf63.png)
+
+## Conclusion: 
+
+Developed a MEAN stack application called ‘Book Order System’ by using google books API. This application provides basic details about books with different categories and also users can purchase books from the most trusted sites. Here we have implemented our knowledge in using Mongo DB as a backend for user login/register authentication, API calls, designing UI. This application is user friendly.
+
+## References:
+
+* https://www.w3schools.com/
+* https://jasonwatmore.com/post/2018/06/14/nodejs-mongodb-simple-api-for-authentication-registration-and-user-management
+* https://www.techiediaries.com/angular/angular-8-7-tutorial-example-rest-api-httpclient-get-ngfor/
 
 
 
