@@ -59,6 +59,8 @@ Used Mongo, Expressjs, and Nodejs for server connection. The server hosted on po
 
 ![image](https://user-images.githubusercontent.com/60243183/86493173-7bbfa280-bd3e-11ea-9c1c-87670e09a07a.png)
 
+## API call
+
 Below is the HTML code for book categorization. Here we categorized based on the type. provided routing to the view books button where users will get more books of that category.
 
 ![image](https://user-images.githubusercontent.com/60243183/86493214-9d208e80-bd3e-11ea-9f28-3e7746211de8.png)
