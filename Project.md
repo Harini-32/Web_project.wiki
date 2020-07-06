@@ -23,7 +23,7 @@
 ## Motivation:
 
 In today's age of stress and anxiety, Everyone of us needs to inculcate the habit of reading books, Books allow us to escape the stress and anxiety of everyday life by allowing us to immerse ourselves in another world or involve us in a topic we find compelling. 
-In this busy digital lifestyle, It is hard to go to a store to find a good book. There are e-commerce websites where we can purchase books but we noticed that there is lack of in-depth categorization of books, reviews from readers and a place to list all our favorites at one place so we are making an effort to create a Web UI to provide all these features at one stop for users.
+In this busy digital lifestyle, It is hard to go to a store to find a good book. There are e-commerce websites where we can purchase books but we noticed that there is lack of in-depth categorization of books, reviews from readers and a place to list all our favorites at one place so we are making an effort to create a Web application to provide all these features at one stop for users.
 
 ## Objective:
 Basically, this application is designed for making it easy to find all the required data about the books in one place. It provides the best user interface with advanced features.
